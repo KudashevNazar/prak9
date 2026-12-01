@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+<circle cx="250" cy="220" r="170" fill="#ffd9a8"/>
+<path d="M250 120 c-30 -40 -90 -20 -80 30 c8 40 80 80 80 80 s72 -40 80 -80 c10 -50 -50 -70 -80 -30z" fill="#e8634f" opacity=".9"/>
+<g transform="translate(70 170) scale(.6)">
+
+<ellipse cx="200" cy="320" rx="150" ry="90" fill="#c98b4e"/>
+<ellipse cx="128" cy="130" rx="38" ry="70" fill="#8a5a2e" transform="rotate(20 128 130)"/>
+<ellipse cx="272" cy="130" rx="38" ry="70" fill="#8a5a2e" transform="rotate(-20 272 130)"/>
+<ellipse cx="200" cy="160" rx="90" ry="95" fill="#c98b4e"/><ellipse cx="200" cy="205" rx="50" ry="40" fill="#fff4e6"/>
+<circle cx="165" cy="145" r="11" fill="#2b2118"/><circle cx="235" cy="145" r="11" fill="#2b2118"/>
+<circle cx="169" cy="141" r="3.5" fill="#fff"/><circle cx="239" cy="141" r="3.5" fill="#fff"/>
+<ellipse cx="200" cy="188" rx="17" ry="12" fill="#2b2118"/>
+<path d="M200 200 v14 M200 214 q-14 12 -26 2 M200 214 q14 12 26 2" stroke="#2b2118" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="200" cy="232" rx="10" ry="12" fill="#e86a6a"/>
+</g>
+<g transform="translate(220 175) scale(.6)">
+
+<ellipse cx="200" cy="320" rx="140" ry="90" fill="#f0a35e"/>
+<path d="M118 120 L130 40 L185 95 Z" fill="#f0a35e"/><path d="M282 120 L270 40 L215 95 Z" fill="#f0a35e"/>
+<path d="M130 108 L137 62 L170 96 Z" fill="#f7c9b4"/><path d="M270 108 L263 62 L230 96 Z" fill="#f7c9b4"/>
+<ellipse cx="200" cy="165" rx="95" ry="85" fill="#f0a35e"/><path d="M185 85 q15 25 0 40 M200 82 v45 M215 85 q-15 25 0 40" stroke="#c9773a" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="160" cy="160" rx="14" ry="17" fill="#7cc36b"/><ellipse cx="240" cy="160" rx="14" ry="17" fill="#7cc36b"/>
+<ellipse cx="160" cy="160" rx="5" ry="14" fill="#1d1d1d"/><ellipse cx="240" cy="160" rx="5" ry="14" fill="#1d1d1d"/>
+<path d="M190 195 h20 l-10 11 z" fill="#e88a9a"/>
+<path d="M200 206 q-10 14 -22 6 M200 206 q10 14 22 6" stroke="#3a2a22" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M150 200 h-55 M150 210 l-52 12 M250 200 h55 M250 210 l52 12" stroke="#3a2a22" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+</svg>

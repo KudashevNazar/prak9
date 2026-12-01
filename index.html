@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Притулок для тварин «Теплий дім» у Луцьку: собаки та коти, які шукають дім, реквізити для допомоги й контакти.">
+    <meta name="theme-color" content="#c0432f">
+    <title>Притулок «Теплий дім» — знайди друга</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">🐾 Теплий дім</a>
+            <nav class="nav" id="nav" aria-label="Головне меню">
+                <a href="#about">Про нас</a>
+                <a href="#animals">Тварини</a>
+                <a href="#adopt">Як забрати</a>
+                <a href="#help">Допомогти</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+            <div class="header__actions">
+                <span class="fav-counter" title="Обрані тварини" aria-label="Обрані тварини">❤ <span id="favCount">0</span></span>
+                <button id="themeBtn" class="theme-btn" title="Змінити тему" aria-label="Змінити тему">🌙</button>
+                <button id="burger" class="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <!-- Головний банер -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__text">
+                <h1>Вони чекають на свій <span>дім</span></h1>
+                <p>Притулок для тварин «Теплий дім» у Луцьку щодня піклується про понад 120 собак і котів. Подаруйте одному з них родину — і отримайте найвідданішого друга.</p>
+                <div class="hero__buttons">
+                    <a href="#animals" class="btn btn--primary">Обрати друга</a>
+                    <a href="#help" class="btn btn--outline">Допомогти притулку</a>
+                </div>
+            </div>
+            <img src="images/hero.svg" width="500" height="400" alt="Собака і кіт з притулку" class="hero__img">
+        </div>
+    </section>
+
+    <!-- Про притулок -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Про притулок</h2>
+            <p class="section-text">Ми працюємо з 2015 року. Усі тварини в притулку проходять огляд ветеринара, вакцинацію та стерилізацію. Наша мета — знайти кожному хвостику люблячих господарів.</p>
+            <div class="stats">
+                <div class="stat"><span class="stat__num">120+</span><span class="stat__label">тварин зараз у притулку</span></div>
+                <div class="stat"><span class="stat__num">1 500</span><span class="stat__label">тварин знайшли дім</span></div>
+                <div class="stat"><span class="stat__num">40</span><span class="stat__label">постійних волонтерів</span></div>
+                <div class="stat"><span class="stat__num">10</span><span class="stat__label">років роботи</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Картки тварин -->
+    <section id="animals" class="animals">
+        <div class="container">
+            <h2 class="section-title">Шукають дім</h2>
+            <p class="section-text">Познайомтеся з нашими підопічними. Кожен із них уже готовий переїхати до нової родини.</p>
+
+            <!-- Фільтр і пошук (JavaScript) -->
+            <div class="toolbar">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Всі</button>
+                    <button class="filter-btn" data-filter="cat">Коти</button>
+                    <button class="filter-btn" data-filter="dog">Пси</button>
+                </div>
+                <input type="search" id="search" class="search" placeholder="🔍 Пошук за ім'ям..." aria-label="Пошук за ім'ям">
+            </div>
+            <p class="found">Знайдено тварин: <b id="foundCount">6</b></p>
+
+            <div class="cards">
+                <article class="card" data-type="cat">
+                    <button class="like-btn" title="Додати в обрані" aria-label="Додати в обрані">♡</button>
+                    <img src="images/barsik.svg" width="400" height="300" loading="lazy" alt="Кіт Барсик">
+                    <div class="card__body">
+                        <div class="card__head">
+                            <h3>Барсик</h3>
+                            <span class="tag tag--cat">Кіт</span>
+                        </div>
+                        <ul class="card__info">
+                            <li><b>Вік:</b> 2 роки</li>
+                            <li><b>Стать:</b> хлопчик</li>
+                            <li><b>Здоров'я:</b> щеплений, стерилізований</li>
+                        </ul>
+                        <p>Ласкавий і грайливий, любить сидіти на руках та ганятися за м'ячиком.</p>
+                        <a href="#contacts" class="btn btn--primary btn--small">Хочу забрати</a>
+                    </div>
+                </article>
+
+                <article class="card" data-type="dog">
+                    <button class="like-btn" title="Додати в обрані" aria-label="Додати в обрані">♡</button>
+                    <img src="images/rex.svg" width="400" height="300" loading="lazy" alt="Пес Рекс">
+                    <div class="card__body">
+                        <div class="card__head">
+                            <h3>Рекс</h3>
+                            <span class="tag tag--dog">Пес</span>
+                        </div>
+                        <ul class="card__info">
+                            <li><b>Вік:</b> 4 роки</li>
+                            <li><b>Стать:</b> хлопчик</li>
+                            <li><b>Здоров'я:</b> щеплений, стерилізований</li>
+                        </ul>
+                        <p>Розумний і спокійний, знає команди «сидіти» та «поруч». Чудовий охоронець.</p>
+                        <a href="#contacts" class="btn btn--primary btn--small">Хочу забрати</a>
+                    </div>
+                </article>
+
+                <article class="card" data-type="cat">
+                    <button class="like-btn" title="Додати в обрані" aria-label="Додати в обрані">♡</button>
+                    <img src="images/murka.svg" width="400" height="300" loading="lazy" alt="Кішка Мурка">
+                    <div class="card__body">
+                        <div class="card__head">
+                            <h3>Мурка</h3>
+                            <span class="tag tag--cat">Кішка</span>
+                        </div>
+                        <ul class="card__info">
+                            <li><b>Вік:</b> 5 років</li>
+                            <li><b>Стать:</b> дівчинка</li>
+                            <li><b>Здоров'я:</b> щеплена, стерилізована</li>
+                        </ul>
+                        <p>Спокійна домашня кішечка, ідеально підійде для квартири та тихої родини.</p>
+                        <a href="#contacts" class="btn btn--primary btn--small">Хочу забрати</a>
+                    </div>
+                </article>
+
+                <article class="card" data-type="dog">
+                    <button class="like-btn" title="Додати в обрані" aria-label="Додати в обрані">♡</button>
+                    <img src="images/lucky.svg" width="400" height="300" loading="lazy" alt="Пес Лакі">
+                    <div class="card__body">
+                        <div class="card__head">
+                            <h3>Лакі</h3>
+                            <span class="tag tag--dog">Пес</span>
+                        </div>
+                        <ul class="card__info">
+                            <li><b>Вік:</b> 1 рік</li>
+                            <li><b>Стать:</b> хлопчик</li>
+                            <li><b>Здоров'я:</b> щеплений</li>
+                        </ul>
+                        <p>Енергійне цуценя-підліток, обожнює прогулянки та дітей. Потребує активних господарів.</p>
+                        <a href="#contacts" class="btn btn--primary btn--small">Хочу забрати</a>
+                    </div>
+                </article>
+
+                <article class="card" data-type="cat">
+                    <button class="like-btn" title="Додати в обрані" aria-label="Додати в обрані">♡</button>
+                    <img src="images/sonya.svg" width="400" height="300" loading="lazy" alt="Кішка Соня">
+                    <div class="card__body">
+                        <div class="card__head">
+                            <h3>Соня</h3>
+                            <span class="tag tag--cat">Кішка</span>
+                        </div>
+                        <ul class="card__info">
+                            <li><b>Вік:</b> 8 місяців</li>
+                            <li><b>Стать:</b> дівчинка</li>
+                            <li><b>Здоров'я:</b> щеплена</li>
+                        </ul>
+                        <p>Допитлива і ніжна, привчена до лотка. Вміє муркотіти як маленький трактор.</p>
+                        <a href="#contacts" class="btn btn--primary btn--small">Хочу забрати</a>
+                    </div>
+                </article>
+
+                <article class="card" data-type="dog">
+                    <button class="like-btn" title="Додати в обрані" aria-label="Додати в обрані">♡</button>
+                    <img src="images/bim.svg" width="400" height="300" loading="lazy" alt="Пес Бім">
+                    <div class="card__body">
+                        <div class="card__head">
+                            <h3>Бім</h3>
+                            <span class="tag tag--dog">Пес</span>
+                        </div>
+                        <ul class="card__info">
+                            <li><b>Вік:</b> 7 років</li>
+                            <li><b>Стать:</b> хлопчик</li>
+                            <li><b>Здоров'я:</b> щеплений, стерилізований</li>
+                        </ul>
+                        <p>Мудрий і відданий пес, який найбільше на світі мріє про теплий куточок і турботу.</p>
+                        <a href="#contacts" class="btn btn--primary btn--small">Хочу забрати</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Форма додавання тварини (динамічне створення елементів) -->
+            <div class="add-animal">
+                <h3>Додати тварину на сайт</h3>
+                <p>Знайшли безпритульну тварину? Додайте її картку — волонтери притулку зв'яжуться з вами.</p>
+                <form id="addForm" class="add-form">
+                    <input type="text" id="petName" placeholder="Ім'я тварини" aria-label="Ім'я тварини" autocomplete="off" required>
+                    <select id="petType" aria-label="Вид тварини">
+                        <option value="cat">Кіт / кішка</option>
+                        <option value="dog">Пес</option>
+                    </select>
+                    <input type="text" id="petAge" placeholder="Вік, напр. 3 роки" aria-label="Вік" required>
+                    <input type="text" id="petDesc" placeholder="Короткий опис" aria-label="Короткий опис" required>
+                    <button type="submit" class="btn btn--primary">Додати картку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Як забрати тварину -->
+    <section id="adopt" class="adopt">
+        <div class="container">
+            <h2 class="section-title">Як забрати тварину</h2>
+            <div class="steps">
+                <div class="step"><span class="step__num">1</span><h3>Оберіть друга</h3><p>Перегляньте картки тварин і виберіть того, хто запав у серце.</p></div>
+                <div class="step"><span class="step__num">2</span><h3>Зателефонуйте нам</h3><p>Домовтеся з куратором про зустріч у зручний для вас час.</p></div>
+                <div class="step"><span class="step__num">3</span><h3>Познайомтеся</h3><p>Приїдіть у притулок, погуляйте та поспілкуйтеся з твариною.</p></div>
+                <div class="step"><span class="step__num">4</span><h3>Заберіть додому</h3><p>Підпишіть договір відповідального утримання — і в путь!</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Реквізити для допомоги -->
+    <section id="help" class="help">
+        <div class="container help__inner">
+            <div class="help__text">
+                <h2 class="section-title section-title--left">Допомогти притулку</h2>
+                <p>Притулок існує завдяки небайдужим людям. Кожна гривня — це корм, ліки та тепло для наших підопічних.</p>
+                <ul class="help__list">
+                    <li>🍖 Корм для собак і котів</li>
+                    <li>💊 Ліки та ветеринарні послуги</li>
+                    <li>🧺 Ковдри, миски, іграшки</li>
+                    <li>🙋 Волонтерська допомога та вигул собак</li>
+                </ul>
+            </div>
+            <div class="requisites">
+                <h3>Реквізити для переказу</h3>
+                <div class="table-wrap">
+                <table>
+                    <tr><td>Отримувач</td><td>ГО «Притулок Теплий дім»</td></tr>
+                    <tr><td>ЄДРПОУ</td><td>12345678</td></tr>
+                    <tr><td>IBAN</td><td id="iban">UA00 0000 0000 0000 0000 0000 0000 0</td></tr>
+                    <tr><td>Банк</td><td>АТ «Назва банку»</td></tr>
+                    <tr><td>Картка</td><td>0000 0000 0000 0000</td></tr>
+                    <tr><td>Призначення</td><td>Благодійна допомога тваринам</td></tr>
+                </table>
+                </div>
+                <button id="copyBtn" class="btn btn--primary btn--small copy-btn">📋 Скопіювати IBAN</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакти</h2>
+            <div class="contacts__grid">
+                <div class="contact"><span class="contact__icon">📍</span><h3>Адреса</h3><p>м. Луцьк, вул. Зелена, 15</p></div>
+                <div class="contact"><span class="contact__icon">📞</span><h3>Телефон</h3><p><a href="tel:+380000000000">+38 (000) 000-00-00</a></p></div>
+                <div class="contact"><span class="contact__icon">✉️</span><h3>Email</h3><p><a href="mailto:info@teplyidim.ua">info@teplyidim.ua</a></p></div>
+                <div class="contact"><span class="contact__icon">🕘</span><h3>Графік відвідування</h3><p>Вт–Нд: 10:00–17:00<br>Пн: вихідний</p></div>
+            </div>
+
+            <!-- Адаптивна карта проїзду (iframe) -->
+            <div class="map">
+                <iframe title="Карта проїзду до притулку" loading="lazy"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=25.30%2C50.72%2C25.36%2C50.76&amp;layer=mapnik"></iframe>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Підвал -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 Притулок «Теплий дім». Навчальний проєкт.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Спливаюче повідомлення та кнопка «вгору» -->
+    <div id="toast" class="toast"></div>
+    <button id="toTop" class="to-top" title="Нагору">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
